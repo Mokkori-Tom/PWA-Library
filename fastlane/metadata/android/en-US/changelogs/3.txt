@@ -1,0 +1,1 @@
+Smaller download: the release build is now shrunk with R8 (about 1.2 MB).
